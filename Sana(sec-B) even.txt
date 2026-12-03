@@ -1,0 +1,116 @@
+Name: Sana Parveen 
+Section B
+Q1.Program for Grade Calculator
+
+ #include<stdio.h>
+ int main ()
+ {
+     int marks;
+     printf("---GRADE CALCULATOR---\n");
+     printf("Enter your marks:");
+     scanf("%d", &marks);
+             if(marks >=90 && marks<=100)
+                 printf("Grade A+");
+             else if(marks >= 80)
+                 printf("Grade A");
+             else if(marks >= 70)
+               printf("Grade B");
+            else if(marks >= 60)
+               printf("Grade C");
+              else if(marks >= 40)
+                printf("Grade D");
+             else if(marks >=0)
+                 printf("Revised");
+             else 
+                 printf("Invalid marks");
+             return 0;
+ }
+
+Q2. Matrix Addition (2-D array)
+
+#include <stdio.h>
+int main()
+{
+    int a[2][2], b[2][2], c[2][2];
+    int i, j;
+
+    printf("Enter first matrix:\n");
+
+    for(i = 0; i < 2; i++)
+    {
+        for(j = 0; j < 2; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+
+    printf("Enter second matrix:\n");
+
+    for(i = 0; i < 2; i++)
+    {
+        for(j = 0; j < 2; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+
+    printf("Addition of matrices:\n");
+
+    for(i = 0; i < 2; i++)
+    {
+        for(j = 0; j < 2; j++)
+        {
+            c[i][j] = a[i][j] + b[i][j];
+            printf("%d ", c[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+Q3. Factorial of a number
+
+ #include<stdio.h>
+ int factorial(int n)
+ {
+    if (n==0|| n==1)
+        return 1;
+     else 
+         return n*factorial(n-1);
+ }
+ int main()
+ {
+     int n;
+     printf("Enter a number:");
+     scanf("%d", &n);
+     printf("Factorial = %d", factorial(n));
+     return 0;
+ }
+
+Q4. Program to Access Array elements using pointers
+
+#include <stdio.h>
+int main()
+{
+    int a[5], i;
+    int *p;
+
+    p = a;
+
+    printf("Enter 5 numbers:\n");
+
+    for(i = 0; i < 5; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+
+    printf("Array elements are:\n");
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("%d ", *(p + i));
+    }
+
+    return 0;
+}
